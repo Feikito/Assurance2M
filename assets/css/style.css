@@ -1,0 +1,136 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /*Définit la police principale du site pour tout le texte.*/
+    background-color: #f9f9f9;
+  }
+
+  /*traitement header*****************************************************/
+  .site-header {
+    background-color: #0d6efd;/*Fond bleu (bleu Bootstrap) pour l’en-tête, avec une ombre légère en dessous.
+*/
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  
+  .main-nav a, /* Les liens du menu sont blancs, sans soulignement, espacés, en gras moyen, et changent de couleur en douceur au survol.*/
+  .mobile-nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+  }
+  
+  .main-nav a:hover,
+  .mobile-nav a:hover {
+    color: #ffc107;
+  }
+  
+  .menu-toggle { /*Le curseur devient une main (cliquable) sur le bouton menu mobile.*/
+    cursor: pointer;
+  }
+  
+  .mobile-nav { /*e menu mobile est caché par défaut et s’affiche en colonne quand activé.*/
+    display: none;
+    flex-direction: column;
+  }
+  
+  .mobile-nav a {
+    padding: 10px 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+  }
+  
+
+  /*section page d'acceuil********************************************************/
+  .hero {
+    background: url('../img/img7.jpg') center/cover no-repeat;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+  }
+  
+  .hero .container {
+    background-color: rgba(0, 0, 0, 0.6); /* filtre sombre pour améliorer la lisibilité */
+    padding: 60px;
+    border-radius: 15px;
+  }
+  
+
+
+/*traitement type d'assurance************************************************/
+  .img-assurance {
+    height: 150px;
+    object-fit: cover;
+    border-bottom: 1px solid #ddd;
+    background-color: #222;
+    
+  }
+  
+  .card-title { /*Titre de la carte en bleu et en gras.*/
+    color: #0d6efd;
+    font-weight: bold;
+  }
+  
+  .card-text {
+    font-size: 0.95rem;
+    color: #444;
+  }
+  
+  .card-img-top {
+    width: 100%;
+    height: 210px;
+    object-fit: contain;
+    padding: 10px;
+  }
+  
+  .card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  }
+
+  .card {
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+
+  
+
+
+/*footer*************************************************/
+  .site-footer {
+    background-color: #222;
+    color: #fff;
+  }
+  
+  .site-footer h5,
+  .site-footer h6 {
+    font-weight: 600;
+  }
+  
+  .site-footer a:hover {
+    text-decoration: underline;
+  }
+  
+  .footer-social {
+    text-align: center;
+    margin-top: 15px;
+  }
+  
+  .footer-social a {
+    color: #fff;
+    margin: 0 10px;
+    font-size: 18px;
+    transition: 0.3s;
+  }
+  
+  .footer-social a:hover {
+    color: #0d6efd;
+  }
+  
+
+  
+
+

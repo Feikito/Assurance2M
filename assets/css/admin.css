@@ -1,0 +1,82 @@
+/* admin.css */
+body {
+    overflow-x: hidden;
+}
+
+#wrapper {
+    display: flex;
+    width: 100%;
+}
+
+#sidebar-wrapper {
+    min-height: 100vh;
+    width: 250px;
+    background-color: #343a40;
+}
+
+#page-content-wrapper {
+    flex: 1;
+}
+
+.list-group-item {
+    border: none;
+}
+
+.list-group-item:hover {
+    background-color: #495057;
+}
+
+
+.card.stat {
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border-radius: 15px;
+    font-size: 1.6rem;
+    font-weight: bold;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    color: white;
+  }
+  .card.stat i {
+    font-size: 2rem;
+    display: block;
+    margin-bottom: 10px;
+  }
+  .card.stat {
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border-radius: 15px;
+    font-size: 1.6rem;
+    font-weight: bold;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    color: white;
+    transition: transform 0.2s ease;
+  }
+  .card.stat:hover {
+    transform: scale(1.05);
+  }
+  .card.stat i {
+    font-size: 2.2rem;
+    display: block;
+    margin-bottom: 10px;
+  }
+  .dashboard-card {
+  min-height: 100%;      /* Pour que la carte prenne toute la hauteur de la colonne */
+  height: 100%;          /* Pour forcer la hauteur */
+  display: flex;
+  flex-direction: column;
+  justify-content: stretch;
+}
+.card-body {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+}
+.card-body .btn {
+  margin-top: auto;
+}
